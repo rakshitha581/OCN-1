@@ -214,13 +214,12 @@ plt.show()
 ## TABULATION
 
 ### Propagation Loss
-<img width="1600" height="1435" alt="image" src="https://github.com/user-attachments/assets/02d7ae77-654a-4e5f-a782-562350899c77" />
-
+<img width="1600" height="1176" alt="WhatsApp Image 2026-12-08 at 11 56 28 AM" src="https://github.com/user-attachments/assets/b2fc259f-1435-4d45-988e-737760484012" />
 
 
 ### Bending Loss
-<img width="1600" height="1059" alt="image" src="https://github.com/user-attachments/assets/f6166687-d1e2-4b44-8ce5-e52133cb436a" />
 
+<img width="1600" height="1097" alt="WhatsApp Image 2026-12-08 at 11 56 47 AM" src="https://github.com/user-attachments/assets/74debd91-a881-44e1-8ad3-f80b07cbfe40" />
 
 
 ## GRAPH
